@@ -2,7 +2,7 @@
 Name=Chipmunk
 Comment=Log viewer tool
 GenericName=Log viewer tool
-Exec=chipmunk files %F
+Exec=chipmunk %F
 Icon=chipmunk
 Type=Application
 Categories=Utility;Development;
